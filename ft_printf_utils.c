@@ -1,6 +1,15 @@
-//
-// Created by Batuhan on 12.05.2026.
-//
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_printf_utils.c                                  :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: btop <btop@student.42istanbul.com.tr>      +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/05/14 19:00:58 by btop              #+#    #+#             */
+/*   Updated: 2026/05/14 21:19:46 by btop             ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "ft_printf.h"
 
 int ft_print_char(int c)
@@ -9,23 +18,20 @@ int ft_print_char(int c)
 	return (1);
 }
 
-//yüzde işaretini yazdırır ve 1 döndürür çünkü sadece bir karakter yazdırılır
 int ft_print_percent(void)
 {
 	write(1, "%", 1);
 	return (1);
 }
 
-// bir stringi karrakter karekter yazdırır ve toplam uzunluğu döndürür
 int ft_print_str(char *str)
 {
 	int count;
 	count = 0;
-	// orijinal printf, NULL bir string geldiğinde "(null)" yazdırır
 	if (str == NULL)
 	{
 		write(1, "(null)", 6);
-		return (0);
+		return (6);
 	}
 	while (str[count] != '\0')
 	{

@@ -1,6 +1,15 @@
-//
-// Created by Batuhan on 12.05.2026.
-//
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_printf.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: btop <btop@student.42istanbul.com.tr>      +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/05/14 19:01:32 by btop              #+#    #+#             */
+/*   Updated: 2026/05/14 19:01:35 by btop             ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 
 #ifndef FT_PRINTF_FT_PRINTF_H
 #define FT_PRINTF_FT_PRINTF_H
@@ -15,6 +24,8 @@ int		ft_print_str(char *str); // NULL bir string geldiğinde "(null)" yazdırır
 int		ft_print_percent(void); // % işaretini yazdırır
 int		ft_print_nbr(int n); // işaretli tam sayıları (%d veya %i) yazdırır
 int		ft_print_unsigned(unsigned int n); // İşaretsiz tam sayıları (%u) yazdırır ve uzunluğunu döndürür.
-
+int	ft_print_hex(unsigned int n, char format);
+int	ft_print_ptr(unsigned long ptr);
+int	ft_print_ptr_hex(unsigned long n); //c dosyasında static de yapabilirsin.
 
 #endif //FT_PRINTF_FT_PRINTF_H

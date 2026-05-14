@@ -1,6 +1,15 @@
-//
-// Created by Batuhan on 12.05.2026.
-//
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_printf.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: btop <btop@student.42istanbul.com.tr>      +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/05/14 19:00:50 by btop              #+#    #+#             */
+/*   Updated: 2026/05/14 21:21:04 by btop             ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "ft_printf.h"
 
 int	ft_check_format(va_list args, const char format)
@@ -35,23 +44,23 @@ int		ft_printf(const char *format, ...)
 	i = 0;
 	print_lenght = 0;
 	va_start(args, format);
-	while (format[i] != '/0')
+	while (format[i] != '\0')
 	{
 		if (format[i] == '%')
 		{
 			i++; // % den sonraki karaktere geç asıl formata gel
 			// burda çantadan veri çekip yönlendirme yapacağız
 			// örneğin %d gördük diyelim, args içinden bir int çekip ft_putnbr ile yazdıracağız
-			// print_length += ft_check_format(args, format[i]);
+			 print_lenght += ft_check_format(args, format[i]);
 			// bu fonksiyon format[i] e göre args içinden veri çekip yazdıracak ve yazdırılan karakter sayısını döndürecek
 		}
 		else
 		{
 			// onormal bir karakter, direkt ekrana yazdır ve sayacı artır
-			// print_lenght += ft_print_char(format[i]);
+			 print_lenght += ft_print_char(format[i]);
 		}
 		i++;
 	}
-	ve_end(args);
+	va_end(args);
 	return (print_lenght);
 }

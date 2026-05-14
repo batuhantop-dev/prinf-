@@ -1,6 +1,15 @@
-//
-// Created by Batuhan on 12.05.2026.
-//
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_print_nbr.c                                     :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: btop <btop@student.42istanbul.com.tr>      +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/05/14 19:01:15 by btop              #+#    #+#             */
+/*   Updated: 2026/05/14 19:01:19 by btop             ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "ft_printf.h"
 
 //işaretli tam sayıları (%d veya %i) yazdırır
@@ -34,4 +43,3 @@ int	ft_print_unsigned(unsigned int n)
 	count += ft_print_char((n % 10) + '0');
 	return (count);
 }
-
